@@ -1,0 +1,30 @@
+{
+  "name": "Change Risk Advisor - skeleton",
+  "nodes": [
+    {
+      "name": "Trigger Change",
+      "type": "servicenowTrigger",
+      "position": [
+        200,
+        200
+      ]
+    },
+    {
+      "name": "Call Risk Service",
+      "type": "httpRequest",
+      "position": [
+        450,
+        200
+      ]
+    },
+    {
+      "name": "Notify Change Manager",
+      "type": "email",
+      "position": [
+        700,
+        200
+      ]
+    }
+  ],
+  "connections": {}
+}

@@ -1,0 +1,1 @@
+Engineered an AI-driven Change Risk Advisor for ServiceNow that synthesizes historical outcomes and vendor advisories via RAG and Gemini to score and explain change risk—improving approval accuracy and reducing failed change incidents.
